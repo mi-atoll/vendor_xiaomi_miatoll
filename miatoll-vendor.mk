@@ -832,16 +832,27 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libcamera_algoup_jni.xiaomi \
+    libcamera_mianode_jni.xiaomi \
     libdiag_system \
+    libdoc_photo \
+    libdoc_photo_c++_shared \
     libdpmctmgr \
     libdpmfdmgr \
     libdpmframework \
     libdpmtcm \
     libfm-hci \
+    libgallery_arcsoft_dualcam_refocus \
+    libgallery_arcsoft_portrait_lighting \
+    libgallery_arcsoft_portrait_lighting_c \
+    libgallery_mpbase \
     libimscamera_jni \
     libimsmedia_jni \
+    libmibokeh_gallery \
     libmmosal \
     libmmparser_lite \
+    librefocus \
+    librefocus_mibokeh \
     vendor.qti.diaghal@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.imsrtpservice@3.0 \
@@ -853,13 +864,17 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentOKGoogleHEXAGON \
     HotwordEnrollmentXGoogleHEXAGON \
     DeviceInfo \
+    MiuiScanner \
     QtiTelephonyService \
     dpmserviceapp \
     ims \
+    MiuiCamera \
+    MiuiExtraPhoto \
     qcrilmsgtunnel \
     com.android.hotwordenrollment.common.util \
     com.qti.dpmframework \
     dpmapi \
+    miui-gson \
     qcrilhook \
     android.hardware.neuralnetworks@1.3-service-qti-hta.xml \
     android.hardware.neuralnetworks@1.3-service-qti.xml \
@@ -915,6 +930,17 @@ PRODUCT_PACKAGES += \
     dpmd
 
 PRODUCT_PACKAGES += \
+    system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_algoup_jni_xiaomi_so \
+    system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_mianode_jni_xiaomi_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libdoc_photo_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libdoc_photo_c++_shared_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_dualcam_refocus_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_portrait_lighting_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_portrait_lighting_c_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_mpbase_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libmibokeh_gallery_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_librefocus_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_librefocus_mibokeh_so \
     vendor_lib_libEGL_adreno_so \
     vendor_lib_libGLESv2_adreno_so \
     vendor_lib_libq3dtools_adreno_so \
